@@ -1,0 +1,1 @@
+export const colorsArray = ['#4C4C9D', '#17B890', '#28112B', '#9A031E', '#007EA7', '#44633F'];
